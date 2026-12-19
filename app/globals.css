@@ -1,0 +1,304 @@
+:root{--maroon:#75172c;--deep:#4c0d1d;--pink:#f8e0e2;--blush:#fff2f1;--ivory:#fffaf4;--gold:#bb8730;--gold-light:#f2cc77;--ink:#382329;--muted:#725b60;--line:#ead6ce;--shadow:0 15px 45px #65162b12;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);color:var(--deep);line-height:1.13;font-weight:500}h1{font-size:clamp(46px,6vw,83px);letter-spacing:-.045em}h2{font-size:clamp(31px,3.4vw,47px);letter-spacing:-.025em}h3{font-size:23px}p{margin-top:12px}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}button{cursor:pointer}img{max-width:100%;display:block}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #cb9c42;outline-offset:3px}::selection{background:#efc2cb;color:var(--deep)}.container{width:min(1240px,calc(100% - 64px));margin-inline:auto}.section{padding-block:70px}.section-title{text-align:center;max-width:680px;margin:0 auto 32px}.section-title p{color:var(--muted)}.eyebrow{display:flex;align-items:center;gap:8px;font-size:11px;line-height:1.5;letter-spacing:.15em;text-transform:uppercase;color:#936822;font-weight:700;margin:0 0 10px}.section-title .eyebrow{justify-content:center}.ornament{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:23px;line-height:1;margin:17px 0}.ornament span{height:1px;width:49px;background:linear-gradient(90deg,transparent,var(--gold))}.ornament span:last-child{transform:rotate(180deg)}.section-title .ornament,.page-hero .ornament{justify-content:center}.skip-link{position:fixed;z-index:99;top:-100px;background:white;padding:8px 15px}.skip-link:focus{top:10px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:12px 21px;border:1px solid transparent;border-radius:7px;min-height:46px;line-height:1.2;font-weight:700;font-size:13px;white-space:nowrap;transition:transform .22s,background .22s,box-shadow .22s}.btn:hover{transform:translateY(-2px);box-shadow:0 7px 20px #56102325}.primary{background:var(--maroon);color:white}.primary:hover{background:var(--deep)}.gold{background:linear-gradient(125deg,#f6dc91,#dcae50);color:var(--deep);border-color:#d2a34f}.outline{border-color:var(--maroon);color:var(--maroon);background:transparent}.outline:hover{background:#fce7e8}.whatsapp{background:#176e42;color:white}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.text-link{display:inline-flex;align-items:center;gap:8px;color:var(--maroon);font-weight:700;margin-top:16px;border-bottom:1px solid #c58e95;padding-bottom:3px}.text-link:hover{color:#a24b55}.section-end{text-align:center;margin-top:28px}.full{width:100%}
+.header{
+ position:sticky;top:0;z-index:30;
+ --nav-margin:clamp(10px,3vw,56px);
+ margin-inline:var(--nav-margin);border-radius:0 0 14px 14px;
+ --glass-tint:rgba(255,198,212,.74);
+ --glass-shine:rgba(255,255,255,.56);
+}
+.header::before{
+ content:"";position:absolute;inset:0 calc(-1 * var(--nav-margin));z-index:-1;
+ pointer-events:none;border-radius:inherit;
+ background:linear-gradient(165deg,var(--glass-shine),transparent 42%,#ffadcb24 75%,#ffffff20),var(--glass-tint);
+ -webkit-backdrop-filter:blur(20px) saturate(155%);
+ backdrop-filter:blur(20px) saturate(155%);
+ box-shadow:inset 0 1px 1px var(--glass-shine),inset 0 -1px 1px #e383a252,0 5px 18px #6b183413;
+}.nav-inner{height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{width:275px;flex-shrink:0}.brand .jalsa-logo{width:100%;mix-blend-mode:multiply}.desktop-nav{display:flex;align-items:center;gap:clamp(15px,2vw,30px)}.desktop-nav a{position:relative;color:var(--deep);font-weight:600;font-size:14px;white-space:nowrap}.desktop-nav a.active:after,.desktop-nav a:hover:after{content:"";height:2px;background:var(--maroon);position:absolute;bottom:-6px;left:0;right:0}.menu-toggle,.icon-btn{background:transparent;padding:9px;border:none;color:var(--maroon);display:none}.drawer-backdrop{position:fixed;inset:0;background:#2809128c;z-index:60}.drawer{position:fixed;left:0;top:0;bottom:0;z-index:61;background:var(--ivory);width:min(360px,90vw);padding:22px;display:flex;flex-direction:column;overflow:auto;box-shadow:var(--shadow)}.drawer-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:17px;gap:12px}.drawer-head .jalsa-logo{width:75%;mix-blend-mode:multiply}.drawer-head .icon-btn{display:grid;place-items:center}.drawer nav{padding:20px 0;display:grid}.drawer nav a{display:flex;align-items:center;justify-content:space-between;padding:14px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:21px}.drawer nav a.active{background:var(--pink);color:var(--maroon);border-radius:6px}.drawer-bottom{display:grid;gap:12px;margin-top:auto}.drawer-bottom>a:not(.btn){display:flex;gap:9px;align-items:center}
+.hero{background:radial-gradient(ellipse at 75% 28%,#fff1e9 0%,#fbe4e3 48%,#f7d8de 100%);padding-top:39px;padding-bottom:30px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:.92fr 1.08fr;align-items:center;gap:35px;min-height:440px}.hero-copy{padding:20px 0 30px}.hero-copy h1 span{color:var(--gold)}.hero-subtitle{font:italic clamp(19px,2vw,24px)/1.4 var(--serif);color:var(--maroon)}.hero-copy>p:last-of-type{max-width:490px;color:var(--muted)}.hero-art{position:relative;padding-left:5%;padding-bottom:3%;min-width:0}.photo{background-repeat:no-repeat;background-color:#e9c8c6;width:100%;overflow:hidden}.hero-photo-frame{border-radius:48% 48% 12px 12px / 38% 38% 12px 12px;overflow:hidden;border:3px solid #c4974f;box-shadow:0 15px 40px #793d392e;background:#f9dfdd}.hero-photo-frame .photo{aspect-ratio:1.31!important}.hero-small{position:absolute;width:45%;bottom:8%;right:0;border:4px solid #f9e8ce;border-radius:14px;overflow:hidden;transform:rotate(5deg);box-shadow:0 10px 30px #541b2f43;outline:1px solid #b68b46}.hero-art>.photo-note{bottom:.5%;left:0}.photo-note{position:absolute;bottom:7px;left:8px;background:#fff9f2e8;border-radius:3px;padding:2px 7px;font-size:10px;color:#624932}.quick-wrap{position:relative}.quick-enquiry{display:grid;grid-template-columns:1.2fr 1fr 1fr auto;align-items:center;gap:15px;padding:18px 24px;background:#fff4f2e8;border:1px solid #f0cfd2;border-radius:10px;box-shadow:0 8px 22px #6311280a}.quick-title{display:flex;align-items:center;gap:12px}.quick-title h2{font-size:23px;letter-spacing:-.03em}.quick-title span{width:34px;height:1px;background:var(--gold)}input,select,textarea{background:#fffdfb;border:1px solid #d9c0bf;color:var(--ink);padding:11px 13px;border-radius:6px;min-width:0;width:100%;font-size:14px;min-height:45px}textarea{resize:vertical}.date-field{display:flex;align-items:center;position:relative}.date-field>svg{position:absolute;left:12px;color:var(--maroon);pointer-events:none}.date-field input{padding-left:37px}
+.event-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.event-card{border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#fffdf9;box-shadow:var(--shadow);transition:transform .25s}.event-card:hover{transform:translateY(-4px)}.event-card .photo{border-bottom:2px solid #d4a75b}.event-copy{padding:21px}.event-copy p{color:var(--muted);font-size:14px}.event-copy .text-link{font-size:13px}.venue-section{background:#f7e8df;padding:48px 0}.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:42px}.split p{color:var(--muted);max-width:620px}.split .btn{margin-top:23px}.venue-image{position:relative}.venue-image .photo,.rounded{border-radius:12px;box-shadow:var(--shadow);border:1px solid #c59b55}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;background:#fffaf5;border:1px solid var(--line);border-radius:12px;margin-top:36px;padding:22px 0;box-shadow:var(--shadow)}.stats>div{display:flex;flex-direction:column;align-items:center;gap:3px;border-right:1px solid var(--line);padding:5px 10px}.stats>div:last-child{border:0}.stats svg{color:var(--gold);stroke-width:1.6}.stats strong{font-size:clamp(23px,3vw,34px);font-family:var(--serif);color:var(--deep);font-weight:500;line-height:1.4}.stats span{color:var(--muted);font-size:12px}.note{font-size:12px;color:var(--muted);line-height:1.5;margin-top:12px}.center{text-align:center}.facility-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.facility-card{background:#fffdf9;border:1px solid var(--line);border-radius:10px;text-align:center;padding:25px 16px;color:var(--gold);min-height:155px;display:grid;justify-items:center;align-content:start;gap:11px}.facility-card h3{font-size:20px}.facility-card p{color:var(--muted);font-size:13px;margin:0}.facility-grid.compact .facility-card{min-height:112px;padding:22px 10px}
+.gallery-section{background:var(--blush)}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.gallery-grid.preview{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.gallery-tile{padding:0;overflow:hidden;text-align:left;border:1px solid var(--line);border-radius:10px;background:white;color:var(--maroon);box-shadow:var(--shadow)}.gallery-tile .photo{aspect-ratio:1.45!important}.gallery-tile>span{padding:11px 12px;display:flex;align-items:center;gap:5px;justify-content:space-between;font:500 18px var(--serif)}.gallery-tile small{font:11px Arial,sans-serif;display:block;color:var(--muted);margin-top:5px}.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:25px}.filters button{padding:8px 18px;border:1px solid var(--line);background:#fffdfa;color:var(--maroon);border-radius:25px}.filters .selected{background:var(--maroon);color:white;border-color:var(--maroon)}.lightbox{position:fixed;inset:0;background:#210810e8;z-index:80;display:flex;align-items:center;justify-content:center;padding:35px 20px}.lightbox-inner{position:relative;width:min(750px,100%)}.gallery-full{width:100%;max-height:75svh;object-fit:contain;border-radius:8px}.lightbox-close{position:absolute;right:8px;top:8px}.lightbox button{display:grid;place-items:center;padding:10px;border:1px solid #e5b7b7;border-radius:50%;background:#fff5ee;color:var(--deep)}.lightbox-controls{display:flex;align-items:center;justify-content:space-between;color:white;margin-top:16px}.lightbox-controls p{margin:0}
+.faq{max-width:830px;margin:auto;display:grid;gap:10px}.faq details{border:1px solid var(--line);border-radius:7px;background:#fffdfa}.faq summary{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:17px 20px;cursor:pointer;list-style:none;font-weight:600;color:var(--deep)}.faq summary::-webkit-details-marker{display:none}.faq details[open] summary svg{transform:rotate(180deg)}.faq details p{border-top:1px solid var(--line);padding:15px 20px;margin:0;color:var(--muted)}.cta-band{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:31px 38px;margin:15px 0 48px;background:radial-gradient(ellipse at 100% 0,#a84f54,transparent 50%),linear-gradient(100deg,#6a1027,#861e39);border:1px solid #ae7b49;border-radius:12px;color:#fff1e8;box-shadow:var(--shadow)}.cta-band h2{color:#fff8ea;font-size:clamp(28px,3.4vw,40px)}.cta-band .eyebrow{color:#e8c57f}.cta-band p:last-child{margin-top:8px}
+.floating{position:fixed;z-index:25;right:15px;bottom:20px;display:flex;flex-direction:column;gap:9px}.floating a,.floating button{display:grid;place-items:center;height:43px;width:43px;border-radius:50%;border:0;color:white;box-shadow:0 3px 17px #0003}.float-phone{background:var(--maroon)}.float-wa{background:#177b4a}.floating .float-top{background:#fff6e8;color:var(--maroon);border:1px solid var(--line)}
+.page-hero{text-align:center;background:#361a23 center 48%/cover;position:relative;isolation:isolate;padding:44px 0 64px;text-shadow:0 1px 5px #200a14}.page-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#21081180,#260d19bf 50%,#21081180)}
+.page-hero>.container{
+ width:fit-content;max-width:calc(100% - 32px);
+ padding:clamp(16px,2vw,28px) clamp(16px,3vw,44px);
+ background:rgba(58,15,32,.42);backdrop-filter:blur(4px);
+ border:1px solid #ffe0ad4d;border-radius:18px
+}
+.page-hero .breadcrumbs,.page-hero h1,.page-hero p{color:#fff9ef}
+.page-hero .ornament{color:#ffda8c}
+.page-hero .ornament span{background:#ffda8c}
+.page-hero h1{font-size:clamp(40px,5.2vw,65px);margin-top:12px}.page-hero p{max-width:650px;margin:0 auto;text-wrap:balance}.breadcrumbs{display:flex;justify-content:center;gap:10px;font-size:12px;color:var(--maroon);margin-bottom:20px}.breadcrumbs a{text-decoration:underline}.real-venue img{width:100%;max-height:420px;object-fit:contain;background:#f6e4dd;border-radius:11px;border:1px solid var(--line)}.real-venue figcaption{font-size:12px;color:var(--muted);margin-top:8px}.real-venue a{text-decoration:underline}.real-gallery{max-width:800px}.location-card{padding:30px;border:1px solid var(--line);background:white;border-radius:10px;box-shadow:var(--shadow);text-align:center}.location-card>svg{color:var(--gold);margin-bottom:10px}.location-card .btn{margin-top:20px}.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}.enquiry-form,.contact-info{padding:30px;border:1px solid var(--line);border-radius:12px;background:#fffdf9;box-shadow:var(--shadow)}.enquiry-form h2,.contact-info h2{font-size:32px}.enquiry-form>p{color:var(--muted);margin-bottom:22px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px}.form-grid label{display:grid;gap:6px;color:var(--deep);font-weight:600;font-size:13px}.form-grid label>*{font-weight:400}.wide{grid-column:1/-1}.enquiry-form small{display:block;font-size:11px;color:var(--muted);margin-top:13px}.form-ready{margin-top:15px;padding:15px;background:#eff8f0;border-radius:8px;color:#25572c}.form-ready p{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px}.form-ready p svg{flex-shrink:0}.contact-info>div{padding:19px 0;border-bottom:1px solid var(--line)}.contact-info>div:last-child{border:0;padding-bottom:0}.contact-info svg{color:var(--gold);margin-bottom:5px}.contact-info h3{font-size:21px}.contact-info p,.contact-info a{color:var(--muted);margin-top:7px;display:inline-block}.contact-info a:hover{text-decoration:underline}
+@media(max-width:1000px){.container{width:calc(100% - 48px)}.nav-inner{height:74px}.brand{width:238px}.desktop-nav,.nav-cta{display:none}.menu-toggle{display:block}.hero-grid{min-height:auto;gap:24px}.hero{padding-top:20px}.hero-copy h1{font-size:clamp(44px,6.7vw,68px)}.hero-copy{padding:25px 0}.quick-enquiry{grid-template-columns:1fr 1fr auto}.quick-title{grid-column:1/-1;justify-content:center}.gallery-grid.preview{grid-template-columns:repeat(3,1fr)}.section{padding-block:55px}}
+@media(max-width:680px){.container{width:calc(100% - 32px)}.nav-inner{height:65px}.brand{width:min(239px,72vw)}.menu-toggle{padding:7px}.hero{padding:12px 0 20px}.hero-grid{grid-template-columns:1fr;gap:10px}.hero-copy{text-align:center;padding:17px 0 3px}.hero-copy .eyebrow,.hero-copy .ornament{justify-content:center}.hero-copy h1{font-size:clamp(43px,11.5vw,58px)}.hero-copy .hero-subtitle{font-size:20px;margin-top:8px}.hero-copy>p:last-of-type{font-size:13px;max-width:335px;margin:10px auto}.buttons{justify-content:center;margin:18px 0 6px;gap:8px}.buttons .btn{padding:10px 12px;font-size:12px;min-height:42px}.hero-art{width:min(450px,100%);margin:0 auto;padding:0 0 5%}.hero-photo-frame{border-width:2px}.hero-photo-frame .photo{aspect-ratio:1.47!important}.hero-small{border-width:3px;width:39%;bottom:7%;right:1%}.hero-art>.photo-note{bottom:0}.quick-wrap{margin-top:16px}.quick-enquiry{display:grid;grid-template-columns:1fr;padding:14px;gap:10px}.quick-title{grid-column:auto}.quick-title h2{font-size:23px}.quick-enquiry .btn{width:100%}.section{padding-block:42px}.section-title{margin-bottom:24px}.section-title h2{font-size:32px}.section-title p{font-size:14px}.event-grid,.split,.contact-grid{grid-template-columns:1fr;gap:17px}.event-card .photo{aspect-ratio:1.9!important}.event-copy{padding:16px}.event-copy h3{font-size:24px}.event-copy p{font-size:14px}.split h2{font-size:32px}.split .ornament{margin-block:12px}.venue-section{padding-block:35px}.stats{padding:8px 0;margin-top:24px}.stats>div{padding:15px 5px}.facility-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.facility-card{padding:17px 10px;min-height:145px}.facility-card h3{font-size:18px}.facility-card p{font-size:12px}.gallery-grid,.gallery-grid.preview{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gallery-tile>span{font-size:16px;padding:10px}.gallery-tile small{font-size:10px}.gallery-grid.preview .gallery-tile:last-child{grid-column:1/-1}.gallery-grid.preview .gallery-tile:last-child .photo{aspect-ratio:2.5!important}.faq summary{font-size:14px;padding:14px}.faq details p{padding:13px;font-size:14px}.cta-band{padding:24px 18px;margin:10px 0 30px;text-align:center;flex-direction:column;gap:15px}.cta-band .eyebrow{justify-content:center}.cta-band p{font-size:14px}.floating{right:9px;bottom:14px;gap:7px}.floating a,.floating button{width:40px;height:40px}.page-hero{padding:22px 0 35px}.page-hero h1{font-size:40px}.page-hero p{font-size:14px}.form-grid{grid-template-columns:1fr;gap:11px}.enquiry-form,.contact-info{padding:20px}.enquiry-form h2,.contact-info h2{font-size:27px}.photo-note{font-size:9px}.filters button{font-size:12px;padding:7px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* Keep the original pink emblem flush with the light navigation surface. */
+.brand{display:flex;align-items:center;justify-content:flex-start;height:100%}
+.brand .jalsa-logo{width:auto;max-width:100%;max-height:75px;mix-blend-mode:normal;mask-image:linear-gradient(to right,transparent 0%,black 3%,black 97%,transparent 100%)}
+.drawer-head .jalsa-logo{mix-blend-mode:normal;border-radius:5px}
+@media(max-width:1000px){.brand .jalsa-logo{max-height:67px}}
+@media(max-width:680px){.brand .jalsa-logo{max-height:58px}}
+
+/* Home masthead */
+.date-placeholder{display:none}
+
+.hero{background:#ffe7e9}
+.hero-photo-frame,.hero-small{mask:var(--shape) center/100% 100%;border:0;border-radius:0;outline:0;background:#bd811d;padding:2px;box-shadow:none}
+.hero-photo-frame{--shape:url(/images/arch.svg);position:relative;padding:5px}
+.hero-photo-frame:before{content:"";position:absolute;inset:2px;background:#fff4e2;mask:var(--shape) center/100% 100% no-repeat}
+.hero-art .hero-photo-frame .photo{position:relative;border:0;aspect-ratio:4/3!important}
+.hero-small{--shape:url(/images/canopy.svg);transform:rotate(4deg)}
+.hero-art :is(.hero-small,.hero-photo-frame) .photo{mask:var(--shape) center/100% 100% no-repeat}
+.hero-copy h1,.hero-copy h1 span{color:#70091e}
+.hero-copy{text-align:center}
+.hero-copy :is(.buttons,.ornament){justify-content:center}
+.hero .hero-subtitle{color:#690819;max-width:none}
+.hero .btn,body:has(.hero) .nav-cta{font-family:var(--serif)}
+.hero .primary,body:has(.hero) .nav-cta{background:#800c23}
+.hero .gold{background:linear-gradient(#ffe689,#e4a32c);color:#4c1205}
+@media(min-width:1001px){
+ .header .nav-inner{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);width:86%;margin-inline:auto;gap:1vw}
+ body:has(.hero) .nav-inner{height:7.6vw;overflow:hidden}
+ .header .nav-actions{display:flex;align-items:center;justify-self:end;gap:clamp(6px,.8vw,14px)}
+ .header .nav-actions .phone-pref{display:grid;width:36px;height:36px;font-size:13px}
+ .header .nav-actions .phone-pref svg{width:19px;height:19px}
+ .header .nav-actions .nav-cta{padding:0 1.05vw;min-height:36px;font:700 clamp(13px,1.1vw,18px) var(--serif)}
+ .header .nav-cta svg{display:none}
+ .header .desktop-nav{gap:clamp(12px,1.65vw,26px)}
+ .header .brand{max-width:100%}
+ body:has(.hero) .brand{width:25.5vw}
+ .header .desktop-nav a{font:600 clamp(12px,1vw,16px) var(--serif)}
+ .hero .btn{min-height:3.15vw;padding:0 1.55vw;font-size:1.35vw;gap:.45vw;border-radius:.8vw}
+ .hero{display:flex;flex-direction:column;min-height:calc(100svh - 7.6vw);padding:0 0 clamp(12px,calc(15svh - 5vw),42px);overflow:visible}
+ .hero-copy .hero-description{font:clamp(15px,1.25vw,22px)/1.5 var(--serif);max-width:31vw;margin:1vw auto 0;text-wrap:balance}
+ .hero-grid{width:90%;margin-left:7%;grid-template-columns:39% 61%;gap:0;min-height:0;flex:1}
+ .hero-copy{padding:0 1vw 0 0}
+ .hero-copy h1{font:700 5.05vw/.93 'Times New Roman',serif;letter-spacing:-.045em;white-space:nowrap}
+ .hero-copy .ornament{margin:1vw 0 .5vw;font-size:2vw}
+ .hero-copy .ornament span{width:5.6vw}
+ .hero .hero-subtitle{font-size:1.72vw;margin:0}
+ .hero-copy .buttons{margin-top:1.2vw;gap:1.4vw}
+ .hero-copy .primary{width:12vw}
+ .hero-art{padding:16px 0;pointer-events:none}
+ .hero-photo-frame{--shape:url(/images/arch-wide.svg);width:min(69%,max(52%,calc(133svh - 15vw - 145px)));margin-inline:auto}
+ .hero-small{width:38%;bottom:1.4vw;height:17.5vw;right:0}
+ .hero-art .photo{height:auto;width:100%}
+ .hero .quick-wrap{width:85%;margin-top:auto}
+ .quick-enquiry{background:#ffdde1;padding:.6vw 5vw .6vw 8vw;grid-template-columns:1.23fr 1fr 1.19fr .92fr;gap:2.8vw}
+ .quick-title h2{font-size:1.46vw;white-space:nowrap}
+ .quick-enquiry :is(input,select,.btn){height:2.45vw;min-height:27px;font:1.14vw var(--serif);padding-block:0;border-radius:6px}
+ .quick-enquiry .btn{font-weight:bold}
+ .date-placeholder{display:block;position:absolute;left:38px;pointer-events:none;font:1.14vw var(--serif)}
+ .date-field:focus-within .date-placeholder{display:none}
+ .date-placeholder~input:not(:focus){color:transparent}
+}
+.hero-art :is(.hero-photo-frame,.hero-small,.photo){mask-repeat:no-repeat}
+@media(min-width:1001px){
+ 
+ body:has(.hero) .brand .jalsa-logo{width:auto;height:auto;max-height:calc(7.6vw - 8px);object-position:center}
+ .hero .hero-subtitle{white-space:nowrap;font:italic 1.67vw 'Times New Roman',serif}
+ .hero-copy h1{transform:scaleX(1.08)}
+ .hero-grid{position:relative}
+ .hero-grid:before,.hero-art:before{content:"";position:absolute;background:url(/images/sprig.svg) center/contain no-repeat;width:13vw;height:9vw;pointer-events:none}
+ .hero-grid:before{left:-10vw;bottom:1vw;transform:rotate(-38deg)}
+ .hero-art:before{right:5%;top:16px;transform:scaleX(-1)}
+}
+@media(max-width:680px){
+ 
+ 
+ body:has(.hero) .brand .jalsa-logo{height:62px;object-fit:contain;object-position:left}
+ .hero{padding:0 0 16px;overflow:hidden}
+ .hero-grid{grid-template-columns:minmax(0,1fr);gap:12px;min-height:0}
+ .hero-copy{padding:2px 0 0}
+ .hero-copy h1{font-size:clamp(35px,11.4vw,56px);line-height:1;letter-spacing:-.04em}
+ .hero-copy .ornament{margin:8px 0;font-size:19px}
+ .hero-copy .hero-subtitle{font-size:clamp(14px,4.1vw,19px);margin:0 auto;line-height:1.3;max-width:none}
+ .hero-copy .buttons{margin:14px 0 0}
+ .hero-copy .buttons .gold{display:none}
+ .hero .hero-copy .buttons .primary{
+   min-width:160px;background:linear-gradient(#ffe689,#e4a32c);color:#4c1205;
+   font-size:16px;border-color:#dcad48
+ }
+ .hero-copy .buttons .btn{padding:9px 3vw;min-height:44px;gap:5px;font-size:clamp(12px,3.5vw,16px)}
+ .hero-art{order:-1;margin-top:12px;padding:0;isolation:isolate}
+ .hero-photo-frame{width:92%;margin-inline:auto}
+ .hero-copy .hero-description{font:15px/1.4 var(--serif);margin:8px auto 0;text-wrap:balance}
+ .hero-art:before,.hero-art:after{content:"";position:absolute;background:url(/images/sprig.svg) center/contain no-repeat;width:28%;aspect-ratio:1.5;top:3%;z-index:-1}
+ .hero-art:before{left:-2%}
+ .hero-art:after{right:-2%;transform:scaleX(-1)}
+ .quick-wrap{margin-top:6px}
+ .quick-enquiry{padding:12px;background:#ffdde1;gap:8px}
+ .quick-title{justify-content:center}
+ .quick-title span{display:none}
+ .quick-title h2{font-size:21px}
+ .quick-enquiry :is(input,select,.btn){font-size:16px}
+ .quick-enquiry label{min-width:0}
+ .quick-enquiry .btn{margin:0}
+}
+
+.bottom-nav{display:none}
+@media(max-width:680px){
+ html{--tab-height:calc(62px + env(safe-area-inset-bottom,0px));scroll-padding-bottom:var(--tab-height)}
+ body{padding-bottom:var(--tab-height)}
+ .bottom-nav{
+   position:fixed;inset:auto 0 0;z-index:29;
+   display:grid;grid-template-columns:repeat(5,1fr);
+   height:var(--tab-height);padding-bottom:env(safe-area-inset-bottom,0px);
+   background:#260d17;color:#f9e6eb;box-shadow:0 -3px 14px #33061720
+ }
+ .bottom-nav a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:500 11px/1.1 Arial,sans-serif}
+ .bottom-nav a[aria-current]{color:#ffd487;font-weight:700}
+ .bottom-nav a[aria-current]:before{content:"";position:absolute;top:0;width:28px;height:3px;border-radius:0 0 4px 4px;background:currentColor}
+ .bottom-nav a:active{background:#ffffff14}
+ .floating{bottom:calc(var(--tab-height) + 12px)}
+}
+.hero-slides{display:block;position:relative;padding:0;pointer-events:auto}
+.hero-slides>svg[data-active]{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .45s ease}
+.hero-slides>svg[data-active=true]{opacity:1}
+.hero-slides>svg:last-child:not([data-active]){position:absolute;inset:0;margin:auto;color:white;background:#260d17bb;border-radius:50%;padding:10px;box-sizing:content-box}
+.hero-slides:focus-visible{outline:3px solid white;outline-offset:-8px}
+@media(prefers-reduced-motion:reduce){.hero-slides>svg[data-active]{transition:none}}
+
+.nav-actions{display:contents}
+.phone-pref{
+ display:none;place-items:center;width:40px;height:40px;padding:0;
+ color:#68162a;background:#fff3f17a;border:1px solid #b46b7944;
+ border-radius:50%;font-size:14px;font-weight:700;cursor:pointer
+}
+.header .brand .jalsa-logo{mask-image:none;mix-blend-mode:normal;object-fit:contain}
+@media(max-width:680px){
+ .header .menu-toggle{display:none}
+ .header .nav-inner{
+   display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:6px;
+   grid-template-rows:100%;height:clamp(66px,20vw,82px);width:calc(100% - 24px)
+ }
+ .phone-pref{display:grid;justify-self:center;width:36px;height:36px;font-size:13px}
+ .phone-pref svg{width:19px;height:19px}
+ .language-toggle{order:-1}
+ .header .nav-inner .brand{width:100%;height:calc(100% - 8px);justify-content:center;min-width:0;overflow:hidden;border-radius:9px;align-self:center}
+ .header .nav-inner .brand .jalsa-logo,body:has(.hero) .header .brand .jalsa-logo{
+   width:100%;height:auto;max-width:234px;max-height:78px;object-position:center
+ }
+ :lang(hi) .hero-copy h1{font-size:clamp(31px,10vw,48px);line-height:1.25;letter-spacing:0}
+ :lang(hi) .buttons .btn{white-space:normal}
+}
+html[lang=hi] :is(h1,h2,h3,.eyebrow){letter-spacing:0;line-height:1.35}
+html[lang=hi] .bottom-nav a{line-height:1.4;font-size:12px}
+html[lang=hi] .hero-copy h1 span{display:none}
+html[lang=hi] .hero-copy h1{line-height:1.24}
+@media(min-width:1001px){
+ html[lang=hi] .hero-copy h1{font-size:4.15vw}
+ html[lang=hi] .hero .hero-subtitle{white-space:normal}
+}
+html[data-theme=dark]{
+ color-scheme:dark;--ivory:#190f15;--ink:#fff2ef;--muted:#e0c8cb;--line:#563742;
+ --pink:#39202c;--blush:#27171f;--gold:#efbd70;--maroon:#ffcc99;--deep:#ffdfcb
+}
+[data-theme=dark] :is(.footer,.bottom-nav,.drawer,.cta-band){background:#230f1a}
+[data-theme=dark] .header{--glass-tint:rgba(52,12,34,.84);--glass-shine:rgba(255,192,218,.15)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ .header{--glass-tint:#ffdae3}
+ [data-theme=dark] .header{--glass-tint:#361329}
+}
+.jalsa-logo{display:block;aspect-ratio:3/1}
+.logo-profiles,.logo-detail{display:none}
+[data-theme=dark] .jalsa-logo > image{filter:url(#logo-gold)}
+[data-theme=dark] :is(.logo-profiles,.logo-detail){display:inline}
+.logo-detail image{filter:url(#logo-brocade)}
+[data-theme=dark] :is(.phone-pref,.filters button,.outline,.floating .float-top){color:#ffd798;background:#452433;border-color:#754956}
+[data-theme=dark] .hero{background:radial-gradient(ellipse at top,#42212e,#1f1019)}
+[data-theme=dark] :is(.hero-copy h1,.hero-copy h1 span,.hero .hero-subtitle,.eyebrow,.text-link:hover){color:#ffdcaa}
+[data-theme=dark] :is(.quick-enquiry,.event-card,.venue-section,.stats,.facility-card,.gallery-section,.faq details,.location-card,.enquiry-form,.contact-info,.form-ready,.photo-note){background:#301d27;color:var(--ink);border-color:var(--line)}
+[data-theme=dark] :is(input,select,textarea){background:#21131b;color:var(--ink);border-color:#735361}
+[data-theme=dark] :is(.primary,.hero .primary,.float-phone,.filters button.selected,.drawer nav a.active){background:#952640;color:white}
+
+[data-theme=dark] .gold{color:#450e1b}
+@media(min-width:1001px){[data-theme=dark] .date-placeholder~input:not(:focus){color:transparent}}
+html:not([data-theme=dark]) .cta-band{
+ background:linear-gradient(110deg,#fff1eb,#fff9ef 60%,#ffe9e6);
+ border-color:#e6c498;color:#674d49;box-shadow:0 8px 26px #7940230a
+}
+html:not([data-theme=dark]) .cta-band h2{color:#522e32}
+html:not([data-theme=dark]) .cta-band .eyebrow{color:#865920}
+.hero-message .hero-description{color:var(--muted);min-height:3lh}
+.hero-message .hero-subtitle{white-space:normal;text-wrap:balance}
+.hero-message h1{min-height:2lh}
+@media(prefers-reduced-motion:no-preference){
+ .hero-message{animation:hero-message-in .5s ease-out}
+ @keyframes hero-message-in{from{opacity:.2;transform:translateY(5px)}}
+}
+
+/* Wedding footer */
+.footer{
+ --foil:#99591e;--rule:#bc804957;--wash:#fff7ed99;
+ position:relative;isolation:isolate;overflow:hidden;
+ background:radial-gradient(ellipse at top,#fff3eb99,transparent 65%),#ffdde1;
+ color:#56323b;border-top:1px solid var(--rule);padding:24px 0 15px;font-size:14px
+}
+[data-theme=dark] .footer{--foil:#f3c579;--rule:#dda75650;--wash:#ffffff0c;color:#f8e4dd}
+.footer:before,.footer:after{
+ content:"";position:absolute;inset:auto auto 0 0;width:clamp(85px,10vw,145px);
+ aspect-ratio:1.5;background:url(/images/sprig.svg) center/contain no-repeat;opacity:.42;z-index:-1
+}
+.footer:after{left:auto;right:0;transform:scaleX(-1)}
+.footer-divider,.footer-bottom{display:flex;align-items:center;justify-content:center;gap:16px;color:var(--foil)}
+.footer-divider:before,.footer-divider:after,.footer-bottom:before,.footer-bottom:after{
+ content:"";width:min(33vw,420px);height:1px;background:linear-gradient(90deg,transparent,var(--foil))
+}
+.footer-divider:after,.footer-bottom:after{transform:scaleX(-1)}
+.footer-grid{
+ display:grid;grid-template-columns:1fr 1.4fr 1fr;align-items:center;
+ width:min(1160px,88%);gap:3vw;margin-block:18px 32px
+}
+.footer-brand{grid-column:2;grid-row:1;text-align:center;border-inline:1px solid var(--rule);padding-inline:18px}
+.footer-brand .jalsa-logo{width:min(100%,305px);margin:auto}
+.footer-brand p{max-width:340px;margin:8px auto 0;line-height:1.55;text-wrap:balance}
+.footer h3{display:flex;align-items:center;gap:14px;color:var(--maroon);font-size:25px;margin-bottom:14px}
+.footer h3:after{content:"";width:55px;height:1px;background:linear-gradient(90deg,var(--foil),transparent)}
+.footer-links{display:grid;grid-template-columns:1fr 1fr}
+.footer-links a,.footer-contact a{display:flex;align-items:center;gap:7px;min-height:40px;line-height:1.4}
+.footer-contact a{gap:11px}
+.footer-links svg,.footer-contact svg{color:var(--foil);flex:none}
+.contact-icon{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--wash)}
+.footer-contact svg,.floating svg,.footer-socials svg{display:block;overflow:visible}
+.floating a,.floating button{padding:0}
+.footer a:hover{color:var(--foil)}
+.footer-socials{display:flex;gap:12px;justify-content:center;margin-top:16px}
+.footer-socials a{
+ display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--maroon);
+ background:var(--wash);border:1px solid var(--rule);box-shadow:0 3px 8px #5815290c
+}
+.footer-socials a:is(:hover,:focus-visible){background:#ffdc99;color:#53102a}
+.footer-bottom{font-size:12px;color:inherit;text-align:center}
+.footer-bottom:before,.footer-bottom:after{width:12%;opacity:.55}
+@media(max-width:900px){
+ .footer-grid{grid-template-columns:1fr 1fr;gap:24px;width:min(680px,87%)}
+ .footer-brand{grid-column:1/-1;border:none;padding:0}
+}
+@media(max-width:680px){
+ .footer{padding:17px 0 18px}
+ .footer-grid{grid-template-columns:1fr;gap:19px;margin-block:10px 24px}
+ .footer-brand .jalsa-logo{max-width:248px}
+ .footer-brand p{font-size:13px}
+ .footer h3{font-size:21px;margin-bottom:6px}
+ .footer-links{grid-template-columns:repeat(3,1fr)}
+ .footer-links a{gap:3px;font-size:13px}
+ .footer-contact{border-top:1px solid var(--rule);padding:16px 38px 0 0}
+ .footer-bottom{font-size:11px;gap:6px;padding-inline:25px}
+ .footer:before,.footer:after{width:70px;opacity:.22}
+}
+
+html{--scroll-thumb:#a34260;--scroll-track:#ffe4ea}
+html[data-theme=dark]{--scroll-thumb:#d98da3;--scroll-track:#311522}
+@supports selector(::-webkit-scrollbar){
+ html::-webkit-scrollbar{width:12px;height:12px}
+ html::-webkit-scrollbar-track{background:var(--scroll-track)}
+ html::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border:2px solid var(--scroll-track);border-radius:16px}
+ html::-webkit-scrollbar-thumb:hover{background:var(--maroon)}
+}
+@supports not selector(::-webkit-scrollbar){
+ html{scrollbar-color:var(--scroll-thumb) var(--scroll-track)}
+}

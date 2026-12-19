@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 100">
+<defs>
+<linearGradient id="g" x2="1" y2="1"><stop stop-color="#ba6b06"/><stop offset=".48" stop-color="#fff8cd"/><stop offset="1" stop-color="#db8810"/></linearGradient>
+<path id="l" fill="url(#g)" d="M0 0 Q9 -12 24 -5 Q17 -6 12 -2 Q6 2 0 0 M0 0 Q10 -6 20 -5"/>
+</defs>
+<g stroke="#bc720f" stroke-width=".8" fill="none">
+<path d="M2 99 Q46 11 126 29 M22 66 Q30 44 22 26 M47 44 Q55 35 53 17 M67 35 Q77 31 89 13 M34 54 Q49 46 65 51 M86 29 Q103 31 117 42 M9 84 Q25 70 43 75"/>
+<use href="#l" transform="translate(22 29) rotate(-115)"/><use href="#l" transform="translate(26 50) rotate(-60)"/><use href="#l" transform="translate(53 22) rotate(-65)"/><use href="#l" transform="translate(55 30) rotate(-25)"/><use href="#l" transform="translate(86 17) rotate(-25)"/><use href="#l" transform="translate(102 27) rotate(-10)"/><use href="#l" transform="translate(122 29) rotate(38)"/><use href="#l" transform="translate(106 36) rotate(43)"/><use href="#l" transform="translate(81 31) rotate(55)"/><use href="#l" transform="translate(61 50) rotate(28)"/><use href="#l" transform="translate(43 51) rotate(43)"/><use href="#l" transform="translate(32 74) rotate(15)"/><use href="#l" transform="translate(10 83) rotate(-82)"/>
+</g></svg>
