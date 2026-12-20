@@ -5,7 +5,7 @@ import {Play} from "lucide-react";
 import {pictures, type Picture} from "@/lib/content";
 
 const slides = (Object.keys(pictures) as Picture[]).filter(
-  name => name !== "lawn-night"
+  name => name !== "lawn-night" && name !== "swing"
 );
 
 export default function HeroSlideshow() {
